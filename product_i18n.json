@@ -75,7 +75,7 @@
       "group_name": "超值寶可金塊"
     }
   },
-  "jp.pokemon.pokemontcgp.sh_cg_pg_001_034": {
+  "jp.pokemon.pokemontcgp.sh_cg_pg_001_035": {
     "ja-JP": {
       "name": "新拡張パックスタートダッシュ！お得なポケゴールド(有償)×35",
       "group_name": "お得なポケゴールド"
@@ -113,41 +113,117 @@
       "group_name": "超值寶可金塊"
     }
   },
-  "jp.pokemon.pokemontcgp.sh_cg_pg_002_023": {
+  "jp.pokemon.pokemontcgp.sh_cg_pg_001_031": {
     "ja-JP": {
-      "name": "周辺グッズ「ピカチュウと仲間たち」つきポケゴールド(有償)×115",
+      "name": "ホリデーセール　お得なポケゴールド(有償)×100",
+      "group_name": "お得なポケゴールド"
+    },
+    "en-US": {
+      "name": "Holiday Sale: Poké Gold (paid) ×100 Deal",
+      "group_name": "Poké Gold Deals"
+    },
+    "fr-FR": {
+      "name": "Soldes des fêtes : offre Poké Lingots (payants) × 100",
+      "group_name": "Offres Poké Lingots"
+    },
+    "it-IT": {
+      "name": "Pokélingotti offerta festiva (a pagam.) ×100",
+      "group_name": "Pokélingotti in offerta"
+    },
+    "de-DE": {
+      "name": "Festtags-Aktion: Ang. für PokéGold (gekauft) × 100",
+      "group_name": "Angebote für PokéGold"
+    },
+    "es-ES": {
+      "name": "Pokélingote (de pago) - oferta festiva ×100",
+      "group_name": "Ofertas de Pokélingotes"
+    },
+    "pt-BR": {
+      "name": "Promoção de Fim de Ano: Pokéouro (Pago) ×100",
+      "group_name": "Oferta de Pokéouro"
+    },
+    "ko-KR": {
+      "name": "홀리데일 세일 특별 포켓골드(유료)×100",
+      "group_name": "특별 포켓골드"
+    },
+    "zh-TW": {
+      "name": "佳節優惠 超值寶可金塊（付費）×100",
+      "group_name": "超值寶可金塊"
+    }
+  },
+  "jp.pokemon.pokemontcgp.sh_cg_pg_001_032": {
+    "ja-JP": {
+      "name": "ホリデーセール　お得なポケゴールド(有償)×200",
+      "group_name": "お得なポケゴールド"
+    },
+    "en-US": {
+      "name": "Holiday Sale: Poké Gold (paid) ×200 Deal",
+      "group_name": "Poké Gold Deals"
+    },
+    "fr-FR": {
+      "name": "Soldes des fêtes : offre Poké Lingots (payants) × 200",
+      "group_name": "Offres Poké Lingots"
+    },
+    "it-IT": {
+      "name": "Pokélingotti offerta festiva (a pagam.) ×200",
+      "group_name": "Pokélingotti in offerta"
+    },
+    "de-DE": {
+      "name": "Festtags-Aktion: Ang. für PokéGold (gekauft) × 200",
+      "group_name": "Angebote für PokéGold"
+    },
+    "es-ES": {
+      "name": "Pokélingote (de pago) - rebaja festiva ×200",
+      "group_name": "Ofertas de Pokélingotes"
+    },
+    "pt-BR": {
+      "name": "Promoção de Fim de Ano: Pokéouro (Pago) ×200",
+      "group_name": "Oferta de Pokéouro"
+    },
+    "ko-KR": {
+      "name": "홀리데이 세일 특별 포켓골드(유료)×200",
+      "group_name": "특별 포켓골드"
+    },
+    "zh-TW": {
+      "name": "佳節優惠 超值寶可金塊（付費）×200",
+      "group_name": "超值寶可金塊"
+    }
+  },
+  "jp.pokemon.pokemontcgp.sh_cg_pg_002_025": {
+    "ja-JP": {
+      "name": "周辺グッズ「メガマフォクシー」つきポケゴールド(有償)×115",
       "group_name": "おまけつきポケゴールド"
     },
     "en-US": {
-      "name": "Poké Gold (paid) ×115 + Accessories (Pikachu & Friends)",
+      "name": "Poké Gold (paid) ×115 + Accessories (Mega Delphox)",
       "group_name": "Poké Gold + Bonuses"
     },
     "fr-FR": {
-      "name": "Poké Lingots (payants) × 115 + Accessoires (Pikachu & ses amis)",
+      "name": "Poké Lingots (payants) × 115 + Accessoires (Méga-Goupelin)",
       "group_name": "Poké Lingots + bonus"
     },
     "it-IT": {
-      "name": "Pokélingotti (a pagamento) ×115 + accessori (Pikachu & co.)",
+      "name": "Pokélingotti (a pagamento) ×115 + accessori (Mega Delphox)",
       "group_name": "Pokélingotti + extra"
     },
     "de-DE": {
-      "name": "PokéGold (gekauft) × 115 + Zubehör (Pikachu & Freunde)",
+      "name": "PokéGold (gekauft) × 115 + Zubehör (Mega-Fennexis)",
       "group_name": "PokéGold + Boni"
     },
     "es-ES": {
-      "name": "Pokélingote (de pago) ×115 + accesorios Pikachu y amigos",
+      "name": "Pokélingote (de pago) ×115 + accesorios Mega-Delphox",
       "group_name": "Pokélingotes + extras"
     },
     "pt-BR": {
-      "name": "Pokéouro (Pago) ×115 + Acessórios (Pikachu & Amigos)",
+      "name": "Pokéouro (Pago) ×115 + Acessórios (Mega Delphox)",
       "group_name": "Pokéouro + Bônus"
     },
     "ko-KR": {
-      "name": "포켓골드(유료)×115 + 주변 상품 「피카츄와 동료들」",
+      "name": "포켓골드(유료)×115 + 주변 상품 「메가마폭시」",
       "group_name": "포켓골드 + 증정분"
     },
     "zh-TW": {
-      "name": "寶可金塊（付費）（附贈周邊物品「皮卡丘與夥伴們」）×115",
+      "name": "寶可金塊（付費）（附贈周邊物品「超級妖火紅狐」）×115",
       "group_name": "附好禮寶可金塊"
     }
   },
